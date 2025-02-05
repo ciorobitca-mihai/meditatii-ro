@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@apollo/server": "^4.11.3",
+    "@maildrop/api": "^1.0.27",
+    "@xmldom/xmldom": "^0.9.7",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "fs": "^0.0.1-security",
+    "graphql": "^16.10.0",
+    "jsdom": "^26.0.0",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^24.1.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "undetected-browser": "^2.0.4"
+  }
+}
